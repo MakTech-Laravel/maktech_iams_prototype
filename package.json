@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node initiate && vite",
-    "build": "node initiate && vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "test:prototype": "node public/prototype/_smoketest.js",
     "test:prototype:browser": "node public/prototype/_filetest.js"
   },
